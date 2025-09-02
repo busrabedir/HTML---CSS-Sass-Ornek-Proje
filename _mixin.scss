@@ -1,0 +1,27 @@
+@mixin container {
+  padding: 20px 5% 20px;
+
+  @include mobile {
+    padding: 50px 3% 30px;
+  }
+}
+
+// Mixin's for responsive design
+
+@mixin laptop {
+  @media (max-width: 1300px) {
+    @content;
+  }
+}
+
+@mixin tablet {
+  @media (max-width: 850px) {
+    @content;
+  }
+}
+
+@mixin mobile {
+  @media (max-width: 525px) {
+    @content;
+  }
+}
